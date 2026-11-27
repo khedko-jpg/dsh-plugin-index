@@ -94,7 +94,6 @@ def main() -> None:
                 "source": {"type": "npm"},
             }],
             "metadata": {
-                "category": "tools",
                 "sortKeys": {
                     "npm_weekly_downloads": row.get("downloads"),
                     "github_stars": row.get("stars"),
